@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "FitLife",
+    "slug": "fitlife",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.fitlife.dailytracker"
+    },
+    "android": {
+      "package": "com.fitlife.dailytracker"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a55f381c-cc4e-4413-be22-03bef72b6646"
+      }
+    },
+    "owner": "nervous_yash"
+  }
+}
